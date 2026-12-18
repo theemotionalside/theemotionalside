@@ -69,7 +69,15 @@ ${\color {#A59C96}JashersㅤIWEC}$
 <details>
     <summary>${\color {#A09590} THEㅤHEARTㅤOFㅤPONYTOWN}$</summary>
  
-‎ponytowns-rewards - paw-town - choco-town - pt-heavyfictkin - casinotown ‎- kaotown - THE-TEMPIST - ‎Knox-Event - piddlesjet
+‎ponytowns-rewards
+paw-town
+choco-town
+pt-heavyfictkin
+casinotown
+kaotown
+THE-TEMPIST
+Knox-Event
+piddlesjet
 
 ${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤOFㅤPONYTOWN}$
 
