@@ -2,7 +2,7 @@
 
 <img align=right src="https://file.garden/akFw1_SGbHAV3C-a/heart%20words%20github.png" width="750" />
 
-<img align=left src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20standing.png" width="260" />
+<img align=left src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20standing.png" width="240" />
 
 <div align="center">
 
@@ -58,6 +58,11 @@ ${\color {#A59C96}JashersㅤIWEC}$
   <img src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20purple%20straight%20swirly%20divider.png" alt="divider" width="200" />
 </p>
 
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
 </div>
 
 <div align="center">
@@ -74,6 +79,11 @@ ${\color {#827276} WE'REㅤGONNAㅤWINㅤOFㅤPONYTOWN (with @venetianblindman!)
 
 music-town
 </details>
+
+</div>
+    </td>
+  </tr>
+</table>
 
 </div>
 
