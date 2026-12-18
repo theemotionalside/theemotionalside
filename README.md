@@ -97,7 +97,6 @@ ${\color {#827276} WE'REㅤGONNAㅤWINㅤOFㅤPONYTOWN (with @venetianblindman!)
 
 [music-town](https://github.com/music-town)
 </details>
-
 </div>
     </td>
   </tr>
