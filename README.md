@@ -11,9 +11,7 @@
  ㅤ
 
  ㅤ
- 
-⊹ ࣪ ˖ 𐔌՞ ܸ.ˬ.ܸ՞𐦯ㅤ.ㅤ${\color {black} ***THE HEART ou ARTEMIS*** ✦ he / him .}$
-
+ ${\color {black} PonyTown's‎‎ The‎‎ Heart!}$
 
 
 
