@@ -69,31 +69,33 @@ ${\color {#A59C96}JashersㅤIWEC}$
 <details>
     <summary>${\color {#A09590} THEㅤHEARTㅤOFㅤPONYTOWN}$</summary>
  
-‎ponytowns-rewards
+‎[ponytowns-rewards](https://github.com/Ponytowns-rewards)
 
-paw-town
+[paw-town](https://github.com/paw-town)
 
-choco-town
+[choco-town](https://github.com/choco-town)
 
-pt-heavyfictkin
+[pt-heavyfictkin](https://github.com/pt-heavyfictkin)
 
-casinotown
+[casinotown](https://github.com/casinotown)
 
-kaotown
+[kaotown](https://github.com/kaotown)
 
-THE-TEMPIST
+[THE-TEMPIST](https://github.com/THE-TEMPIST)
 
-Knox-Event
+[Knox-Event](https://github.com/knox-event)
 
-piddlesjet
+[piddlesjet](https://github.com/piddlesjet)
+
+[ponyhonors](https://github.com/ponyhonors)
 
 ${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤOFㅤPONYTOWN}$
 
-music-town
+[music-town](https://github.com/music-town)
 
 ${\color {#827276} WE'REㅤGONNAㅤWINㅤOFㅤPONYTOWN (with @venetianblindman!) }$
 
-music-town
+[music-town](https://github.com/music-town)
 </details>
 
 </div>
