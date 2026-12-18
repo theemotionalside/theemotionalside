@@ -11,7 +11,15 @@
  ㅤ
 
  ㅤ
- ${\color {black} PonyTown's‎‎ The‎‎ Heart!}$
+ ${\color {#35283D}ㅤTHEㅤHEARTㅤouㅤARTEMISㅤ✦}$ㅤ${\color {#7D6D72} heㅤ/ㅤhimㅤ.ㅤ}$
+ ${\color {#7D6D72}ㅤIDkinㅤofㅤtheㅤheartㅤ.ㅤAuDHDㅤ+ㅤBPDㅤ}$
+ 
+ ${\color {#35283D} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘ }$
+
+ <details>
+    <summary>${\color {#7D6D72} BYI}$</summary>
+    This is the hidden content that appears when the dropdown opens.
+</details>
 
 
 
