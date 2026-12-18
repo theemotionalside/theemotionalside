@@ -64,7 +64,7 @@ ${\color {#A59C96}JashersㅤIWEC}$
   <tr>
     <td align="center">
 </div>
-
+  <img src="https://file.garden/akFw1_SGbHAV3C-a/heart%20sitting%20github%20better.png" alt="divider" width="150" />
 <div align="center">
 <details>
     <summary>${\color {#A09590} THEㅤHEARTㅤOFㅤPONYTOWN}$</summary>
