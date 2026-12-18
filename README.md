@@ -43,8 +43,8 @@ ${\color {#A59C96}JashersㅤIWEC}$
     <summary>${\color {#35283D} KINs + F/Os}$</summary>
 ㅤ
 
-![kin list](https://img.shields.io/badge/kin%20list-%2385767A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftheheartkin)
-![yume list](https://img.shields.io/badge/yume%20list-%23A8A09A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftrite)
+![kin list](https://img.shields.io/badge/kin%20list-%2385767A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftheheartkin)(https://pronouns.cc/@heartkintros)
+![yume list](https://img.shields.io/badge/yume%20list-%23A8A09A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftrite)/(https://rentry.co/trite)
 
  ${\color {#7D6D72}ID/hvykinㅤofㅤTheㅤHeartㅤ;ㅤDBLs/mediamatesㅤDNI }$
  ${\color {#A59C96}MindㅤandㅤSoulㅤareㅤmyㅤBROTHERS! }$
