@@ -12,7 +12,7 @@
 
  ㅤ
  
-⊹ ࣪ ˖ 𐔌՞ ܸ.ˬ.ܸ՞𐦯ㅤ.ㅤ${\color {#35283D} ***THE HEART ou ARTEMIS*** ✦ he / him .}$
+⊹ ࣪ ˖ 𐔌՞ ܸ.ˬ.ܸ՞𐦯ㅤ.ㅤ${\color {black} ***THE HEART ou ARTEMIS*** ✦ he / him .}$
 
 
 
