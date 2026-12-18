@@ -1,6 +1,6 @@
-![divider](https://file.garden/akFw1_SGbHAV3C-a/heart%20purple%20github%20divider.png)
+![top](https://file.garden/akFw1_SGbHAV3C-a/heart%20purple%20github%20divider.png)
 
-![humility's a virtue; pride, a sin (or so it has been said)](https://file.garden/akFw1_SGbHAV3C-a/heart%20words%20github.png)
+<img align=right src="https://file.garden/akFw1_SGbHAV3C-a/heart%20words%20github.png" width="750" />
 
 <img align=left src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20standing.png" width="260" />
 
@@ -14,20 +14,26 @@
  ${\color {#35283D}ㅤTHEㅤHEARTㅤouㅤARTEMISㅤ✦ㅤheㅤ/ㅤhimㅤ.ㅤ}$
  ${\color {#A09590}ㅤIDkinㅤofㅤtheㅤheartㅤ.ㅤAuDHDㅤ+ㅤBPDㅤ}$
  
- ${\color {#A29892} ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘ }$
+<p align="center">
+  <img src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20swirly%20divider.png" alt="divider" width="250" />
+</p>
+
 
  <details>
     <summary>${\color {#7D6D72} BYI}$</summary>
 
-I'm a very anxious and somewhat sensitive person , please iwcare if we aren't close!!
-I use a typing quirk sometimes, it shouldn't affect screen readers though!
+ ${\color {#49394C} I'mㅤaㅤveryㅤanxiousㅤpersonㅤ,ㅤpleaseㅤiwcareㅤifㅤweㅤaren'tㅤclose!!}$
+ ${\color {#35283D} Iㅤuseㅤaㅤtypingㅤquirkㅤsometimes!}$
   
 <details>
-    <summary>${\color {#827276} DNI}$</summary>
+    <summary>${\color {#827276} DNI/IWC}$</summary>
 
-T.R.A.S.H / proship, profic, darkship, jashship / factkins, RPF yumeshippers / AI supporters / radqueers, xenosatanists / endo/willogenic "systems" / people who cosplay the third reich/nazis / zionists / people who CONSTANTLY make jokes about israel/tel aviv
+ ${\color {#49394C} T.R.A.S.Hㅤ/ㅤproship,ㅤprofic,ㅤdarkship,ㅤjashship}$
+ ${\color {#817175} ㅤfactkins,ㅤRPFㅤyumeshippers /ㅤAIㅤsupportersㅤ/ㅤ}$
+ ${\color {#7a6080} ㅤradqueers, ㅤxenosatanistsㅤ/ㅤpeopleㅤwhoㅤcosplayㅤtheㅤthird}$
+ ${\color {#35283D}reich/nazisㅤ/ㅤzionists}$
 
-Jashers IWEC
+${\color {#A59C96}JashersㅤIWEC}$
 
 </details>
 
@@ -35,7 +41,7 @@ Jashers IWEC
 
 <details>
     <summary>${\color {#35283D} KINs + F/Os}$</summary>
-
+ㅤ
 
 ![kin list](https://img.shields.io/badge/kin%20list-%2385767A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftheheartkin)
 ![yume list](https://img.shields.io/badge/yume%20list-%23A8A09A?style=flat-square&link=https%3A%2F%2Frentry.co%2Ftrite)
@@ -48,14 +54,27 @@ Jashers IWEC
  ${\color {#49394C} W2Iㅤ.ㅤI'mㅤoftenㅤofftab!ㅤfeelㅤfreeㅤtoㅤC+H }$
  ${\color {#7a6080} whenever!ㅤDNCopyㅤ+ㅤDNCoverㅤ(unlessㅤC+H!) }$
  
- ${\color {#35283D}ꕀㅤ}$
+ <p align="center">
+  <img src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20purple%20straight%20swirly%20divider.png" alt="divider" width="200" />
+</p>
 
 </div>
 
 <div align="center">
 <details>
     <summary>${\color {#A09590} THEㅤHEARTㅤOFㅤPONYTOWN}$</summary>
+ 
+‎ponytowns-rewards - paw-town - choco-town - pt-heavyfictkin - casinotown ‎- kaotown - THE-TEMPIST - ‎Knox-Event - piddlesjet
 
+${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤOFㅤPONYTOWN}$
+
+music-town
+
+${\color {#827276} WE'REㅤGONNAㅤWINㅤOFㅤPONYTOWN (with @venetianblindman!) }$
+
+music-town
 </details>
 
 </div>
+
+![bottom](https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20purple%20divider%20bottom.png)
