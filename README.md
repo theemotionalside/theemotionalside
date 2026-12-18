@@ -4,4 +4,15 @@
 
 <img align=left src="https://file.garden/akFw1_SGbHAV3C-a/heart%20github%20standing.png" width="330" />
 
- ‎ ${\color {#35283D} ══════════════════}$
+<div align="center">
+
+ ㅤ
+
+ ㅤ
+
+ ㅤ
+ 
+⊹ ࣪ ˖ 𐔌՞ ܸ.ˬ.ܸ՞𐦯ㅤㅤㅤ$\color{#35283D}{\text{***THE HEART***}}$
+
+
+</div>
