@@ -28,7 +28,7 @@
 [INTERESTS !](https://rentry.co/syzoth)
   
 <details>
-    <summary>${\color {#827276} DNI/IWC}$</summary>
+    <summary>${\color {#827276} DNI}$</summary>
 
  ${\color {#49394C} T.R.A.S.Hㅤ/ㅤproship,ㅤprofic,ㅤdarkship,ㅤjashship}$
  ${\color {#817175} ㅤfactkins,ㅤRPFㅤyumeshippers /ㅤAIㅤsupportersㅤ/ㅤ}$
