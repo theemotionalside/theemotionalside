@@ -24,6 +24,8 @@
 
  ${\color {#49394C} I'mㅤaㅤveryㅤanxiousㅤpersonㅤ,ㅤpleaseㅤiwcareㅤifㅤweㅤaren'tㅤclose!!}$
  ${\color {#35283D} Iㅤuseㅤaㅤtypingㅤquirkㅤsometimes!}$
+
+[INTERESTS !](https://rentry.co/syzoth)
   
 <details>
     <summary>${\color {#827276} DNI/IWC}$</summary>
