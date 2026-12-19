@@ -88,6 +88,8 @@ ${\color {#A59C96}JashersㅤIWEC}$
 
 [ponyhonors](https://github.com/ponyhonors)
 
+[pt-everypony](https://github.com/pt-everypony)
+
 ${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤOFㅤPONYTOWN}$
 
 [music-town](https://github.com/music-town)
