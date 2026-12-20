@@ -35,7 +35,7 @@
  ${\color {#7a6080} ㅤradqueers, ㅤxenosatanistsㅤ/ㅤpeopleㅤwhoㅤcosplayㅤtheㅤthird}$
  ${\color {#35283D}reich/nazisㅤ/ㅤzionists}$
 
-${\color {#A59C96}JashersㅤIWEC}$
+${\color {#A59C96}Jashers,ㅤselfcest/mirrorshippersㅤIWEC}$
 
 </details>
 
@@ -48,8 +48,8 @@ ${\color {#A59C96}JashersㅤIWEC}$
 [kin list](https://pronouns.cc/@heartkintros) ; [yume list](https://rentry.co/trite)
 
  ${\color {#7D6D72}ID/hvykinㅤofㅤTheㅤHeartㅤ;ㅤDBLs/mediamatesㅤDNI }$
- ${\color {#A59C96}MindㅤandㅤSoulㅤareㅤmyㅤBROTHERS! }$
- ${\color {#A09590}Heartㅤcosplayersㅤmakeㅤmeㅤuncomfortable,ㅤsoz}$
+ ${\color {#A59C96}MindㅤandㅤSoulㅤareㅤmyㅤBROTHERS!ㅤjashshippersㅤDNI }$
+ ${\color {#9E928D}Heartㅤcosplayersㅤmakeㅤmeㅤuncomfortable,ㅤsoz}$
 
 </details>
 
