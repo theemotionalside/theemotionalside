@@ -70,29 +70,13 @@ ${\color {#A59C96}JashersㅤIWEC}$
 <details>
     <summary>${\color {#A09590} THEㅤHEARTㅤOFㅤPONYTOWN}$</summary>
  
-‎[ponytowns-rewards](https://github.com/Ponytowns-rewards)
+‎[ponytowns-rewards](https://github.com/Ponytowns-rewards) — [paw-town](https://github.com/paw-town) — [choco-town](https://github.com/choco-town)
 
-[paw-town](https://github.com/paw-town)
+[pt-heavyfictkin](https://github.com/pt-heavyfictkin) — [casinotown](https://github.com/casinotown) — [kaotown](https://github.com/kaotown)
 
-[choco-town](https://github.com/choco-town)
+[THE-TEMPIST](https://github.com/THE-TEMPIST) — [Knox-Event](https://github.com/knox-event) — [piddlesjet](https://github.com/piddlesjet)
 
-[pt-heavyfictkin](https://github.com/pt-heavyfictkin)
-
-[casinotown](https://github.com/casinotown)
-
-[kaotown](https://github.com/kaotown)
-
-[THE-TEMPIST](https://github.com/THE-TEMPIST)
-
-[Knox-Event](https://github.com/knox-event)
-
-[piddlesjet](https://github.com/piddlesjet)
-
-[ponyhonors](https://github.com/ponyhonors)
-
-[pt-everypony](https://github.com/pt-everypony)
-
-[PonyTown-collective](https://github.com/ponytown-collective)
+[ponyhonors](https://github.com/ponyhonors) — [pt-everypony](https://github.com/pt-everypony) — [PonyTown-collective](https://github.com/ponytown-collective)
 
 ${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤOFㅤPONYTOWN}$
 
