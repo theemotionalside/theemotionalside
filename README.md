@@ -49,6 +49,7 @@ ${\color {#A59C96}JashersㅤIWEC}$
 
  ${\color {#7D6D72}ID/hvykinㅤofㅤTheㅤHeartㅤ;ㅤDBLs/mediamatesㅤDNI }$
  ${\color {#A59C96}MindㅤandㅤSoulㅤareㅤmyㅤBROTHERS! }$
+ ${\color {#A09590}Heartㅤcosplayersㅤmakeㅤmeㅤuncomfortable,ㅤsoz}$
 
 </details>
 
