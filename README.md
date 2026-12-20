@@ -49,7 +49,7 @@ ${\color {#A59C96}Jashers,ㅤselfcest/mirrorshippersㅤIWEC}$
 
  ${\color {#7D6D72}ID/hvykinㅤofㅤTheㅤHeartㅤ;ㅤDBLs/mediamatesㅤDNI }$
  ${\color {#A59C96}MindㅤandㅤSoulㅤareㅤmyㅤBROTHERS!ㅤjashshippersㅤDNI }$
- ${\color {#9E928D}Heartㅤcosplayersㅤmakeㅤmeㅤuncomfortable,ㅤsoz}$
+ ${\color {#604F5D}Heartㅤcosplayersㅤmakeㅤmeㅤuncomfortable,ㅤsoz}$
 
 </details>
 
