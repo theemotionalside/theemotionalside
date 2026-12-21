@@ -30,7 +30,7 @@
 <details>
     <summary>${\color {#827276} DNI}$</summary>
 
- ${\color {#49394C} T.R.A.S.Hㅤ/ㅤproship,ㅤprofic,ㅤdarkship,ㅤjashship}$
+ ${\color {#49394C} T.R.A.S.Hㅤ/ㅤproship,ㅤprofic,ㅤdarkship,ㅤjashship,ㅤbatcest}$
  ${\color {#817175} ㅤfactkins,ㅤRPFㅤyumeshippers /ㅤAIㅤsupportersㅤ/ㅤ}$
  ${\color {#7a6080} ㅤradqueers, ㅤxenosatanistsㅤ/ㅤpeopleㅤwhoㅤcosplayㅤtheㅤthird}$
  ${\color {#35283D}reich/nazisㅤ/ㅤzionists}$
