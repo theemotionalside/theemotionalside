@@ -79,6 +79,8 @@ ${\color {#A59C96}Jashers,ㅤselfcest/mirrorshippersㅤIWEC}$
 
 [ponyhonors](https://github.com/ponyhonors) — [pt-everypony](https://github.com/pt-everypony) — [PonyTown-collective](https://github.com/ponytown-collective)
 
+[pt-inferno](https://github.com/pt-inferno)
+
 ${\color {#7a6080} THEㅤHEARTㅤACOUSTICㅤANDㅤLIGHTㅤOFㅤPONYTOWN}$
 
 [music-town](https://github.com/music-town)
